@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Management System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+    <h1>Student Course Management System</h1>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/students">Students</a>
+    <a href="/courses">Courses</a>
+</nav>
+
+<div class="container">
+    <h2>Welcome to Student Course Management System</h2>
+<p> This system helps you manage students, courses, and enrollments easily. </p>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Students</h3>
+        <p>Add, view, and delete students.</p>
+        <a href="/students">
+            <button>Go to Students</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Courses</h3>
+        <p>Manage available courses.</p>
+        <a href="/courses">
+            <button>Go to Courses</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Enrollments</h3>
+        <p>Enroll students into courses.</p>
+        <a href="/enrollments">
+            <button>Go to Enrollments</button>
+        </a>
+    </div>
+</div>
+</div>
+
+</body>
+</html>
